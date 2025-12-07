@@ -12,7 +12,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        DB::statement("ALTER TABLE orders MODIFY COLUMN status ENUM('ordered','delivered','canceled','cancelled') DEFAULT 'ordered'");
+        //DB::statement("ALTER TABLE orders MODIFY COLUMN status ENUM('ordered','delivered','canceled','cancelled') DEFAULT 'ordered'");
     }
 
     /**
@@ -20,6 +20,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        DB::statement("ALTER TABLE orders MODIFY COLUMN status ENUM('ordered','delivered','canceled') DEFAULT 'ordered'");
+       // DB::statement("ALTER TABLE orders MODIFY COLUMN status ENUM('ordered','delivered','canceled') DEFAULT 'ordered'");
     }
 };
